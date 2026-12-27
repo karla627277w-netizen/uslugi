@@ -4,7 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Юля · ИИ для бизнеса</title>
-<meta name="claude:search" content="Сайт ИИ-интегратора для малого бизнеса: бесплатный разбор, ролики и аватары с ИИ, визуал для маркетплейсов, ИИ-сотрудники, сайты, разведка спроса, база знаний, адаптация сотрудников, обучение и сопровождение, частые вопросы. Тёмный первый экран с работающим демо-чатом, который подбирает набор услуг под бизнес, ниже светлые разделы с макетами телефона, сайта, переписки и графика спроса, цены и форма заявки в Телеграм.">
+<meta name="claude:search" content="Сайт ИИ-интегратора для малого бизнеса: бесплатный разбор, ролики и аватары с ИИ, визуал для маркетплейсов, ИИ-сотрудники (администратор, ответы на отзывы, догрев базы), сайты, разведка спроса, база знаний, адаптация сотрудников, обучение. Схема работы ИИ-сотрудника, таблица каналов (Телеграм, ВК, MAX, Авито, WB, Ozon, Instagram, WhatsApp), цены с абонентской платой, вопросы и заявка в Телеграм.">
+<meta name="description" content="Внедряю ИИ в малый бизнес под ключ: ролики и маскоты, визуал для маркетплейсов, сайты, ИИ-сотрудники, которые отвечают клиентам, база знаний и обучение команды. Бесплатный разбор.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Юля · ИИ для бизнеса">
+<meta property="og:description" content="Ролики, сайты, ИИ-сотрудники и обучение команды. Бесплатный разбор: где ИИ окупится у вас.">
+<meta property="og:url" content="https://karla627277w-netizen.github.io/uslugi/">
+<meta property="og:image" content="https://karla627277w-netizen.github.io/uslugi/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0c0e0d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c0e0d'/%3E%3Ctext x='32' y='44' font-family='Arial' font-weight='700' font-size='34' text-anchor='middle' fill='%233ddc97'%3E%D0%AE%3C/text%3E%3C/svg%3E">
 <link rel="preload" href="fonts/manrope-cyr.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:Manrope;font-weight:300 800;font-display:swap;src:url(fonts/manrope-cyr.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
@@ -82,7 +92,8 @@ nav .btn{min-height:40px;font-size:14px;padding:0 16px}
 .dir>div>p{font-size:18px;color:var(--mute);max-width:44ch;margin:16px 0 26px}
 .svc{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 20px;padding:16px 0;border-top:1px solid var(--line)}
 .svc b{font-weight:600;font-size:17px}
-.svc .pr{font-weight:600;white-space:nowrap}
+.svc .pr{font-weight:600;white-space:nowrap;text-align:right}
+.svc .pr em{display:block;font-style:normal;font-weight:500;font-size:13px;color:var(--mute)}
 .svc small{grid-column:1/-1;color:var(--mute);font-size:15px;line-height:1.5}
 .svc .meta{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px;color:var(--mute)}
 .pick{display:inline-flex;align-items:center;gap:8px;min-height:40px;cursor:pointer;font-weight:600;color:var(--ink)}
@@ -173,14 +184,35 @@ form textarea{min-height:120px;resize:vertical}
 .faq details[open] summary::after{content:"−"}
 .faq details p{margin:10px 0 0;color:var(--mute);max-width:70ch}
 #faqs{margin-top:32px}
+.how .lab{font-size:14px;color:var(--a2);font-weight:700;margin-bottom:14px}
+.flow{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;counter-reset:f}
+.flow li{background:var(--g);border-radius:14px;padding:20px 18px;position:relative}
+.flow li b{display:block;font-weight:600;font-size:17px;margin-bottom:6px}
+.flow li p{margin:0;color:var(--mute);font-size:15px;line-height:1.5}
+.flow li:not(:last-child)::after{content:"";position:absolute;right:-12px;top:50%;width:12px;height:2px;background:var(--a2)}
+.flow li:last-child{background:#dff7ea}
+@media(max-width:1000px){.flow{grid-template-columns:minmax(0,1fr)}.flow li:not(:last-child)::after{right:auto;left:28px;top:auto;bottom:-12px;width:2px;height:12px}}
+.chan{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:clamp(24px,4vw,60px);margin-top:clamp(40px,6vw,72px);align-items:start}
+.chan h3{margin-bottom:14px}
+.tw{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-weight:600;color:var(--mute);font-size:14px;padding:0 12px 10px 0;border-bottom:1px solid var(--line)}
+td{padding:13px 12px 13px 0;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{font-weight:600;white-space:nowrap}
+td .t{display:inline-block;font-size:13px;font-weight:700;border-radius:6px;padding:2px 8px;margin-bottom:4px}
+.t.free{background:#dff7ea;color:var(--a2)}.t.api{background:#e8eefc;color:#2c4fb8}.t.part{background:#fdf0dc;color:#9a5b00}.t.half{background:var(--g);color:var(--mute)}
+.fn{font-size:13px;color:var(--mute);margin-top:22px}
+@media(max-width:900px){.chan{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;text-align:start;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--mute);font-weight:500;font-size:13px}#chans td{padding-inline-start:0}#chans td::before{content:none}#chans td:first-child{font-size:17px;padding-bottom:6px}#chans td:last-child{color:var(--mute)}}
+.msg li b{white-space:normal;text-align:right}
 footer{padding-block:28px;font-size:14px}
 footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media(prefers-reduced-motion:reduce){html,.log{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
-</style>
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
 
-<nav><div class="in"><b>Юля<span>.</span>ИИ</b><div class="links"><a href="#razbor">Разбор</a><a href="#uslugi">Услуги</a><a href="#kak">Как работаю</a><a href="#faq">Вопросы</a></div><a class="btn" href="#zayavka">Обсудить задачу</a></div></nav>
+<nav><div class="in"><b>Юля<span>.</span>ИИ</b><div class="links"><a href="#razbor">Разбор</a><a href="#uslugi">Услуги</a><a href="#kak-ustroeno">Как устроено</a><a href="#kak">Как работаю</a><a href="#faq">Вопросы</a></div><a class="btn" href="#zayavka">Обсудить задачу</a></div></nav>
 
 <header class="hero band dark"><div class="in">
   <div>
@@ -216,6 +248,20 @@ footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <section id="uslugi" class="band" style="padding-top:0"><div class="in" id="dirs"></div>
   <p class="in mute" style="font-size:14px;margin-top:20px">Цены стартовые: точную назову, когда пойму задачу.</p>
 </section>
+
+<section id="kak-ustroeno" class="band how"><div class="in">
+  <div class="lab">Как это устроено</div>
+  <h2>Как работает ИИ-сотрудник</h2>
+  <ol class="flow" id="flow"></ol>
+  <div class="chan">
+    <div>
+      <h3>Подключаю только официально</h3>
+      <p class="mute">Через открытые подключения самих площадок или их официальных партнёров. Поэтому ваш аккаунт не заблокируют за бота. Переписки и данные клиентов храню на сервере в России, нейросеть подбираю под задачу и бюджет.</p>
+    </div>
+    <div class="tw"><table class="stack"><thead><tr><th>Канал</th><th>Как подключаю</th><th>Что нужно от вас</th></tr></thead><tbody id="chans"></tbody></table></div>
+  </div>
+  <p class="fn">*Instagram принадлежит компании Meta, которая признана экстремистской и запрещена в России.</p>
+</div></section>
 
 <section id="kak" class="band dark"><div class="in">
   <h2>Как я работаю</h2>
@@ -256,18 +302,19 @@ const S={
  mpphoto:{t:'Фото товара в нейросети',d:'Товар в красивых сценах и на моделях без фотографа и студии. 5 кадров для карточки и соцсетей.',s:'1–2 дня',p:2500},
  mpinfo:{t:'Инфографика для карточки',d:'Слайды с преимуществами, размерами и составом по требованиям WB и Ozon.',s:'2–3 дня',p:3000},
  mpvideo:{t:'Видеообложка карточки',d:'Короткое видео товара для WB, Ozon и Яндекс Маркета: оживление фото, движение камеры, текст.',s:'1–2 дня',p:2000},
- admin:{t:'ИИ-администратор',d:'Отвечает клиентам в Телеграме вашими словами, называет цены, записывает и напоминает о визите. Сложное передаёт вам.',s:'1–2 недели',p:15000},
- seller:{t:'ИИ-менеджер Авито и маркетплейсов',d:'Отвечает покупателям и на отзывы, пока вы заняты. Тон и правила задаёте вы.',s:'1–2 недели',p:15000},
- dogrev:{t:'Догрев базы',d:'Находит клиентов, которые давно не приходили, и пишет им личное предложение. Возвращает тех, кто уже платил.',s:'1 неделя',p:10000},
+ admin:{t:'ИИ-администратор',d:'Отвечает клиентам в Телеграме вашими словами, называет цены, записывает и напоминает о визите. Сложное передаёт вам.',s:'1–2 недели',p:15000,mo:3000},
+ seller:{t:'ИИ-менеджер Авито и маркетплейсов',d:'Отвечает покупателям и на отзывы, пока вы заняты. Тон и правила задаёте вы.',s:'1–2 недели',p:15000,mo:3000},
+ dogrev:{t:'Догрев базы',d:'Находит клиентов, которые давно не приходили, и пишет им личное предложение. Возвращает тех, кто уже платил.',s:'1 неделя',p:10000,mo:2000},
+ reviews:{t:'Ответы на отзывы',d:'На WB и Ozon ИИ отвечает на отзывы и вопросы сам, вашим тоном. Для Яндекс Карт и 2ГИС присылает готовый ответ в Телеграм: остаётся нажать «отправить».',s:'3–5 дней',p:5000,mo:1500},
  bot:{t:'Телеграм-бот',d:'Запись, каталог, приём заявок, оплата. Для селлеров: проверка отзыва и выплата кэшбека.',s:'3–7 дней',p:10000},
- spy:{t:'Разведчик конкурентов',d:'Раз в неделю присылает в Телеграм сводку: что конкуренты выложили, что у них залетело, какие цены и акции.',s:'3–5 дней',p:6000},
+ spy:{t:'Разведчик конкурентов',d:'Раз в неделю присылает в Телеграм сводку: что конкуренты выложили, что у них залетело, какие цены и акции.',s:'3–5 дней',p:6000,mo:1500},
  site:{t:'Сайт или лендинг',d:'Одностраничник с услугами, ценами и записью или сайт со входом и бронированием. Заявки сразу в Телеграм.',s:'3–7 дней',p:15000},
  magnet:{t:'Лид-магнит, квиз или калькулятор',d:'Гайд, чек-лист, квиз или калькулятор цены на сайт. Человек получает пользу и оставляет контакт.',s:'2–4 дня',p:5000},
  niche:{t:'Разведка ниши и спроса',d:'Сколько людей ищет ваши услуги, растёт ли спрос, что продают конкуренты и где сидят клиенты.',s:'2–3 дня',p:5000},
  offer:{t:'Упаковка и оффер',d:'Разбор вашей аудитории и её слов, сильный оффер, линейка продуктов от бесплатного до основного.',s:'3–5 дней',p:7000},
  geo:{t:'Карты и ответы нейросетей',d:'Чтобы вас находили в Яндекс Картах, 2ГИС и в ответах Алисы и ChatGPT. С замером до и после.',s:'1 неделя',p:7000},
- kb:{t:'База знаний компании',d:'Собираю в одно место регламенты, прайсы, скрипты и ответы на частые вопросы. ИИ-помощник отвечает сотрудникам по этой базе, а не по памяти.',s:'1–2 недели',p:15000},
- onboard:{t:'Адаптация нового сотрудника',d:'Система обучения: план первых дней, короткие уроки, проверочные вопросы и ИИ-наставник в Телеграме, который отвечает новичку и показывает вам, как он учится.',s:'1–2 недели',p:20000},
+ kb:{t:'База знаний компании',d:'Собираю в одно место регламенты, прайсы, скрипты и ответы на частые вопросы. ИИ-помощник отвечает сотрудникам по этой базе, а не по памяти.',s:'1–2 недели',p:15000,mo:2000},
+ onboard:{t:'Адаптация нового сотрудника',d:'Система обучения: план первых дней, короткие уроки, проверочные вопросы и ИИ-наставник в Телеграме, который отвечает новичку и показывает вам, как он учится.',s:'1–2 недели',p:20000,mo:2000},
  teach:{t:'Обучение команды',d:'Научу вас и сотрудников пользоваться ChatGPT и другими нейросетями под ваши задачи: тексты, картинки, ответы клиентам.',s:'занятие 1,5 часа',p:3000},
  care:{t:'Сопровождение',d:'Слежу, чтобы всё работало, дорабатываю под новые задачи и каждый месяц присылаю отчёт, что сделали ИИ-сотрудники.',s:'в месяц',p:5000}
 };
@@ -282,7 +329,7 @@ const M={
 const D=[
  {l:'Видео и контент',h:'Ролики, которые смотрят до конца',p:'Короткие ролики, свой персонаж-маскот и говорящий аватар. Самый дешёвый способ получать охваты без рекламы.',m:'video',ids:['reels','mascot','avatar','content']},
  {l:'Для маркетплейсов',h:'Карточка, на которую нажимают',p:'Фото, инфографика и видео товара без фотографа и студии. Для WB, Ozon, Яндекс Маркета и Авито.',m:'market',ids:['mpphoto','mpinfo','mpvideo']},
- {l:'ИИ-сотрудники',h:'Работают, пока вы заняты клиентами',p:'Отвечают ночью и в выходные, записывают, возвращают старых клиентов и следят за конкурентами. Сложное передают вам.',m:'bot',ids:['admin','seller','dogrev','bot','spy']},
+ {l:'ИИ-сотрудники',h:'Работают, пока вы заняты клиентами',p:'Отвечают ночью и в выходные, записывают, возвращают старых клиентов и следят за конкурентами. Сложное передают вам.',m:'bot',ids:['admin','seller','reviews','dogrev','bot','spy']},
  {l:'Сайты',h:'Страница, которая приводит заявки',p:'Клиент сразу понимает, что вы делаете и сколько это стоит, и оставляет заявку.',m:'web',ids:['site','magnet']},
  {l:'Спрос и продвижение',h:'Сначала цифры, потом реклама',p:'Проверяю, есть ли спрос и где ваши клиенты, упаковываю предложение и делаю так, чтобы вас находили в картах и нейросетях.',m:'grow',ids:['niche','offer','geo']},
  {l:'Команда и знания',h:'Новый сотрудник выходит на работу за дни, а не за месяцы',p:'Собираю знания компании в одну базу, выстраиваю обучение новичков и учу команду пользоваться ИИ. После сдачи остаюсь на связи.',m:'care',ids:['kb','onboard','teach','care']}
@@ -294,12 +341,15 @@ const B=[
  {k:'auto',t:'Автосервис',why:'Дорогую услугу покупают после доверия: страница с ценами, ролики «до и после», карты.',ids:['site','reels','geo']},
  {k:'expert',t:'Эксперт',why:'Нужны охваты и способ превращать подписчиков в заявки:',ids:['content','magnet','offer']}
 ];
-const INT=['Telegram','MAX','Авито','Wildberries','Ozon','Яндекс Маркет','YCLIENTS','amoCRM','Google Таблицы','Яндекс Карты','2ГИС','Instagram','ВКонтакте'];
+const INT=['Телеграм','ВКонтакте','MAX','Авито','Wildberries','Ozon','Instagram*','WhatsApp','YCLIENTS','amoCRM','Битрикс24','Google Таблицы','Яндекс Карты','2ГИС'];
 const FAQ=[
  ['У меня маленький бизнес. Мне это вообще нужно?','Как раз малому бизнесу ИИ окупается быстрее всего: один ИИ-администратор или пакет роликов заменяет часы работы владельца. На бесплатном разборе честно скажу, есть ли смысл.'],
  ['Сколько моего времени это займёт?','Час на старте, чтобы рассказать о бизнесе и ответить на вопросы, и по 10–15 минут на проверку вариантов. Остальное делаю я.'],
  ['У меня нет сайта и CRM. Можно начать?','Да. Начать можно с Телеграма и таблицы, а сайт или бот добавим, когда понадобятся.'],
  ['Что если результат не понравится?','Показываю работу по шагам и правлю до согласования. Цену и объём фиксируем до начала, без доплат по ходу.'],
+ ['Сколько это стоит в месяц после запуска?','У ИИ-сотрудников есть абонентская плата: в неё входят сервер, нейросеть и моя поддержка. Платные тарифы площадок, например Авито или сервиса для Instagram*, оплачиваете напрямую им, а я подскажу самый выгодный.'],
+ ['Аккаунт не заблокируют за бота?','Подключаю только через официальные API площадок и их партнёров. Никаких программ, которые входят в аккаунт под вашим логином и паролем.'],
+ ['Где хранятся данные моих клиентов?','На сервере в России, доступ только у вас и у меня. Если нужно, ставлю российскую нейросеть, YandexGPT или GigaChat, чтобы данные не уходили за границу.'],
  ['ИИ не наговорит клиентам лишнего?','ИИ-сотрудник отвечает только по вашим ценам и правилам. Вопросы, на которые нет ответа, он передаёт вам. Все переписки вы видите.']
 ];
 const steps=[['Пишете в Телеграм','Коротко: что за бизнес и чего хотите.','15 минут'],['Обсуждаем','Уточняю задачу, называю цену и срок до начала работы.','1 день'],['Делаю и показываю','Первый вариант быстро, дальше правки по шагам.','от 2 дней'],['Сдаю под ключ','Файлы, доступы и инструкция. Подскажу, что дальше.','в срок']];
@@ -311,8 +361,12 @@ try{(JSON.parse(localStorage.getItem('uslugi-picked'))||[]).forEach(x=>S[x]&&pic
 const slow=!matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 $('dirs').innerHTML=D.map(d=>`<article class="dir"><div><div class="lab">${d.l}</div><h2>${d.h}</h2><p>${d.p}</p>
-${d.ids.map(id=>{const s=S[id];return `<div class="svc"><b>${s.t}</b><span class="pr">от ${rub(s.p)}</span><small>${s.d}</small><div class="meta"><span>${s.s}</span><label class="pick"><input type="checkbox" data-id="${id}"> В заявку</label></div></div>`}).join('')}
+${d.ids.map(id=>{const s=S[id];return `<div class="svc"><b>${s.t}</b><span class="pr">от ${rub(s.p)}${s.mo?`<em>+ от ${rub(s.mo)} в месяц</em>`:''}</span><small>${s.d}</small><div class="meta"><span>${s.s}</span><label class="pick"><input type="checkbox" data-id="${id}"> В заявку</label></div></div>`}).join('')}
 </div><div class="mock" style="flex-direction:column">${M[d.m]}</div></article>`).join('');
+const FLOW=[['Клиент пишет','В Телеграм, ВК, MAX, Авито, WhatsApp или Instagram*, днём или ночью.'],['Сообщение приходит на сервер','Через официальное подключение площадки, за секунду.'],['ИИ читает вашу базу','Цены, услуги, правила, свободные окна, ответы на частые вопросы.'],['Отвечает и делает дело','Записывает в YCLIENTS или таблицу, принимает заявку, напоминает о визите.'],['Сложное передаёт вам','Уведомление в Телеграм. Все переписки видны целиком.']];
+const CH=[['Телеграм','free','Напрямую, бесплатно','Ничего. Бот можно подключить и к вашему личному аккаунту'],['ВКонтакте','free','Напрямую, бесплатно','Сообщество ВК'],['MAX','free','Напрямую, бесплатно','ИП, юрлицо или самозанятость'],['Авито','api','Официальный API Авито','Профиль компании и тариф Авито с доступом к чатам по API'],['Wildberries','api','Официальный API продавца','Токен из кабинета продавца'],['Ozon','api','Официальный API продавца','Для чатов нужна подписка Premium Plus'],['Instagram*','part','Через официального партнёра Meta','Профессиональный аккаунт и тариф сервиса-партнёра'],['WhatsApp','part','Через официального провайдера','Бизнес-номер, оплата провайдеру и Meta'],['Яндекс Карты, 2ГИС','half','Готовый ответ вам в Телеграм','Доступ к карточке организации']];
+$('flow').innerHTML=FLOW.map(([t,d])=>`<li><b>${t}</b><p>${d}</p></li>`).join('');
+$('chans').innerHTML=CH.map(([c,k,how,need])=>`<tr><td>${c}</td><td><span class="t ${k}">${how}</span></td><td>${need}</td></tr>`).join('');
 $('ints').innerHTML=INT.map(x=>`<span>${x}</span>`).join('');
 $('faqs').innerHTML=FAQ.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
 $('steps').innerHTML=steps.map(([t,d,s])=>`<div class="step"><span>${s}</span><b>${t}</b><p>${d}</p></div>`).join('');
@@ -331,7 +385,7 @@ quick.addEventListener('click',async e=>{const b=e.target.closest('button');if(!
  quick.querySelectorAll('button').forEach(q=>q.disabled=true);
  add(esc(x.t),'me');await wait(300);
  const sum=x.ids.reduce((a,id)=>a+S[id].p,0);
- const m=await bot(`${x.why}<ul>${x.ids.map(id=>`<li><span>${S[id].t}</span><b>от ${rub(S[id].p)}</b></li>`).join('')}</ul><div class="sum"><span>Итого</span><span>от ${rub(sum)}</span></div><button type="button">Отправить заявку с этим набором</button>`);
+ const m=await bot(`${x.why}<ul>${x.ids.map(id=>`<li><span>${S[id].t}</span><b>от ${rub(S[id].p)}${S[id].mo?' + '+rub(S[id].mo)+'/мес':''}</b></li>`).join('')}</ul><div class="sum"><span>Итого</span><span>от ${rub(sum)}</span></div><button type="button">Отправить заявку с этим набором</button>`);
  m.querySelector('button').addEventListener('click',()=>{x.ids.forEach(id=>picked.add(id));if(!$('biz').value)$('biz').value=x.t;syncChecks();drawChosen();$('zayavka').scrollIntoView()});
  await wait(500);await bot('Хотите посмотреть другой бизнес? Выберите ниже.');
  quick.querySelectorAll('button').forEach(q=>q.disabled=false);
