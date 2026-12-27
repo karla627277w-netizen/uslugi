@@ -4,271 +4,268 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Юля · ИИ для бизнеса</title>
-<meta name="claude:search" content="Яркий сайт-визитка с услугами для бизнеса: ИИ-ролики и мультики с маскотом, сайты, Телеграм-боты, ИИ-помощники, разведка ниши, продвижение в картах. Жёлтые, красные и мятные полосы, толстые чёрные контуры, нарисованная гусыня-маскот, большие цветные панели по направлениям. Можно выбрать свой бизнес и получить готовый набор услуг, отметить нужное и собрать заявку в Телеграм.">
-<link rel="preload" href="fonts/unbounded-cyr.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="claude:search" content="Сайт ИИ-интегратора для малого бизнеса: ролики с ИИ, маскоты, сайты, Телеграм-боты, ИИ-помощники, разведка спроса и продвижение в картах. Тёмный первый экран с работающим демо-чатом, который подбирает набор услуг под бизнес, ниже светлые разделы с макетами телефона, сайта, переписки и графика спроса, цены и форма заявки в Телеграм.">
+<link rel="preload" href="fonts/manrope-cyr.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-@font-face{font-family:Manrope;font-weight:400 800;font-display:swap;src:url(fonts/manrope-cyr.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
-@font-face{font-family:Manrope;font-weight:400 800;font-display:swap;src:url(fonts/manrope-lat.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:Unbounded;font-weight:600 800;font-display:swap;src:url(fonts/unbounded-cyr.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
-@font-face{font-family:Unbounded;font-weight:600 800;font-display:swap;src:url(fonts/unbounded-lat.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-
-/* Яркая тема одна на оба режима: жёлтый, красный, мятный, сирень, чёрный контур */
-:root{color-scheme:light;--k:#111;--w:#fff;--y:#ffd23f;--r:#ff4b3e;--m:#7fe0bf;--l:#b9a8ff;--p:#fff6dc}
+@font-face{font-family:Manrope;font-weight:300 800;font-display:swap;src:url(fonts/manrope-cyr.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Manrope;font-weight:300 800;font-display:swap;src:url(fonts/manrope-lat.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{color-scheme:light;--d:#0c0e0d;--d2:#161a18;--d3:#232826;--w:#fff;--g:#f3f4f3;--line:#e4e6e5;--ink:#101211;--mute:#646a67;--a:#3ddc97;--a2:#0a7d55}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:76px;scroll-behavior:smooth}
-body{margin:0;background:var(--w);color:var(--k);font:17px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Unbounded,Manrope,sans-serif;line-height:1.02;margin:0;font-weight:800}
-h1{font-size:clamp(40px,7.2vw,92px);letter-spacing:-.02em}
-h2{font-size:clamp(32px,5vw,64px);letter-spacing:-.01em}
-h3{font-size:clamp(20px,2.2vw,26px)}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--w);color:var(--ink);font:17px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{margin:0;font-weight:500;letter-spacing:-.03em;line-height:1.06}
+h1{font-size:clamp(38px,5.6vw,72px)}
+h2{font-size:clamp(30px,4vw,52px)}
+h3{font-size:clamp(22px,2.2vw,28px)}
 p{margin:0 0 12px}
 a{color:inherit}
-.band{padding-block:clamp(44px,6vw,96px);padding-left:max(5vw,16px);padding-right:max(5vw,16px);border-bottom:3px solid var(--k)}
-.in{max-width:1240px;margin:0 auto}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 24px;border:3px solid var(--k);background:var(--k);color:var(--w);font:800 17px Manrope,sans-serif;text-decoration:none;cursor:pointer;box-shadow:5px 5px 0 var(--k);transition:transform .12s,box-shadow .12s}
-.btn.y{background:var(--y);color:var(--k)}
-.btn.wh{background:var(--w);color:var(--k)}
-.btn:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--k)}
-.btn:active{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--k)}
-:focus-visible{outline:3px solid var(--l);outline-offset:3px}
+.band{padding-block:clamp(56px,8vw,120px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1200px;margin:0 auto}
+.dark{background:var(--d);color:#e9ecea}
+.mute{color:var(--mute)}
+.dark .mute{color:#9aa39f}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:10px;border:1px solid transparent;background:var(--a);color:#06130d;font:600 16px Manrope,sans-serif;text-decoration:none;cursor:pointer;transition:background .2s,border-color .2s}
+.btn:hover{background:#62e8ad}
+.btn.ghost{background:transparent;color:inherit;border-color:currentColor}
+.btn.ghost:hover{background:rgba(127,127,127,.12)}
+.btn.ink{background:var(--ink);color:#fff}
+.btn.ink:hover{background:#2a2f2c}
+:focus-visible{outline:2px solid var(--a);outline-offset:3px}
 
-nav{position:sticky;top:0;z-index:5;background:var(--w);border-bottom:3px solid var(--k)}
-nav .in{display:flex;align-items:center;gap:22px;min-height:64px;padding-inline:max(5vw,16px);max-width:none}
-nav b{font:800 20px Unbounded,sans-serif;margin-right:auto;white-space:nowrap}
-nav .links{display:flex;gap:22px}
-nav .links a{text-decoration:none;font-weight:700;padding:10px 0}
-nav .links a:hover{text-decoration:underline 3px;text-underline-offset:6px}
-nav .btn{min-height:44px;box-shadow:3px 3px 0 var(--k);padding:0 16px;font-size:15px}
+nav{position:sticky;top:0;z-index:5;background:rgba(12,14,13,.86);backdrop-filter:blur(12px);color:#e9ecea;border-bottom:1px solid var(--d3)}
+nav .in{display:flex;align-items:center;gap:28px;min-height:64px;padding-inline:max(5vw,16px);max-width:none}
+nav b{font-weight:700;font-size:18px;margin-right:auto;white-space:nowrap}
+nav b span{color:var(--a)}
+nav .links{display:flex;gap:26px;font-size:15px}
+nav .links a{text-decoration:none;color:#b9c1bd;padding:10px 0}
+nav .links a:hover{color:#fff}
+nav .btn{min-height:40px;font-size:14px;padding:0 16px}
 @media(max-width:760px){nav .links{display:none}}
 
-.hero{background:var(--y);position:relative;overflow:hidden}
-.hero .in{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px;align-items:center}
-.hero p{font-size:clamp(18px,1.6vw,21px);max-width:34ch;margin:22px 0 30px;font-weight:600}
-.hero .row{display:flex;gap:16px;flex-wrap:wrap}
-.hero svg{width:100%;height:auto;display:block;overflow:visible}
-@media(max-width:860px){.hero .in{grid-template-columns:minmax(0,1fr)}.hero svg{max-width:480px;margin:0 auto}}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.95fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero p.sub{font-size:clamp(18px,1.5vw,20px);max-width:40ch;margin:24px 0 34px}
+.hero .row{display:flex;gap:14px;flex-wrap:wrap}
+.hero .tags{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:40px;font-size:14px;color:#9aa39f}
+.hero .tags span::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--a);margin-right:8px;vertical-align:middle}
+@media(max-width:900px){.hero .in{grid-template-columns:minmax(0,1fr)}}
 
-.ticker{background:var(--k);color:var(--y);overflow:hidden;border-bottom:3px solid var(--k);white-space:nowrap}
-.ticker div{display:inline-flex;gap:38px;padding:14px 0;font:800 clamp(18px,2vw,24px) Unbounded,sans-serif;animation:run 38s linear infinite}
-.ticker span::after{content:"✳";margin-left:38px;color:var(--r)}
-@keyframes run{to{transform:translateX(-50%)}}
+.chat{background:var(--d2);border:1px solid var(--d3);border-radius:18px;overflow:hidden;box-shadow:0 30px 80px -30px rgba(61,220,151,.25)}
+.chat header{display:flex;align-items:center;gap:12px;padding:14px 18px;border-bottom:1px solid var(--d3)}
+.chat .av{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#3ddc97,#1b8f62);display:grid;place-items:center;font-weight:800;color:#06130d}
+.chat header small{display:block;color:#7f8a85;font-size:13px}
+.chat header small::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--a);margin-right:6px}
+.log{padding:18px;display:flex;flex-direction:column;gap:10px;height:380px;overflow-y:auto;scroll-behavior:smooth}
+.msg{max-width:86%;padding:11px 14px;border-radius:14px;font-size:15px;line-height:1.5}
+.msg.bot{background:var(--d3);border-bottom-left-radius:4px}
+.msg.me{background:var(--a);color:#06130d;align-self:flex-end;border-bottom-right-radius:4px;font-weight:600}
+.msg ul{margin:8px 0 6px;padding:0;list-style:none}
+.msg li{display:flex;justify-content:space-between;gap:14px;padding:5px 0;border-top:1px solid #343b38}
+.msg li b{font-weight:600;white-space:nowrap}
+.msg .sum{display:flex;justify-content:space-between;gap:14px;font-weight:700;padding-top:6px;border-top:1px solid #4a524e}
+.msg button{margin-top:10px;width:100%;min-height:42px;border-radius:9px;border:0;background:var(--a);color:#06130d;font:700 15px Manrope,sans-serif;cursor:pointer}
+.typing{display:flex;gap:4px;padding:14px}
+.typing i{width:7px;height:7px;border-radius:50%;background:#7f8a85;animation:blink 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes blink{50%{opacity:.25}}
+.quick{display:flex;flex-wrap:wrap;gap:8px;padding:14px 18px 18px;border-top:1px solid var(--d3)}
+.quick button{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid #3a423e;background:transparent;color:#dfe5e2;font:500 14px Manrope,sans-serif;cursor:pointer}
+.quick button:hover{border-color:var(--a);color:#fff}
+.quick button:disabled{opacity:.4;cursor:default}
 
-.dirs{background:var(--p)}
-.dirs .head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:34px}
-.dirs .head p{max-width:42ch;font-weight:600;margin:0}
-.dir{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);border:3px solid var(--k);box-shadow:8px 8px 0 var(--k);margin-bottom:34px;background:var(--c)}
-.dir:nth-child(even){grid-template-columns:minmax(0,1fr) minmax(0,1.25fr)}
-.dir:nth-child(even) .pic{order:-1;border-left:0;border-right:3px solid var(--k)}
-.dir .txt{padding:clamp(20px,3vw,40px)}
-.dir .txt>p{font-size:18px;font-weight:600;max-width:46ch;margin:14px 0 22px}
-.dir .pic{border-left:3px solid var(--k);background:var(--w);display:grid;place-items:center;padding:20px}
-.dir .pic svg{width:100%;max-width:420px;height:auto}
-@media(max-width:860px){.dir,.dir:nth-child(even){grid-template-columns:minmax(0,1fr)}.dir .pic,.dir:nth-child(even) .pic{order:-1;border:0;border-bottom:3px solid var(--k)}.dir .pic svg{max-width:300px}}
-.svc{border-top:3px solid var(--k);padding:16px 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 18px;align-items:start}
-.svc h3{font-size:19px;font-weight:600}
-.svc .pr{font:800 19px Unbounded,sans-serif;white-space:nowrap;text-align:right}
-.svc .d{grid-column:1/-1;margin:0;font-size:16px}
-.svc .meta{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:15px}
-.svc .meta i{font-style:normal;background:var(--w);border:2px solid var(--k);padding:2px 10px;font-weight:700}
-.pick{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:800;cursor:pointer;margin-left:auto}
-.pick input{appearance:none;width:26px;height:26px;border:3px solid var(--k);background:var(--w);margin:0;cursor:pointer;display:grid;place-items:center}
-.pick input:checked{background:var(--k)}
-.pick input:checked::after{content:"";width:8px;height:14px;border:solid var(--y);border-width:0 3px 3px 0;transform:rotate(45deg) translate(-1px,-2px)}
+.pain{border-bottom:1px solid var(--line)}
+.pain p{font-size:clamp(24px,3vw,38px);line-height:1.3;letter-spacing:-.02em;max-width:30ch;margin:0}
+.pain p span{color:#a9aeab}
 
-.fit{background:var(--r);color:var(--w)}
-.fit .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:start}
-.fit p.sub{font-size:19px;font-weight:600;margin:16px 0 24px;max-width:36ch}
-.chips{display:flex;flex-wrap:wrap;gap:12px}
-.chips button{min-height:48px;padding:0 18px;border:3px solid var(--k);background:var(--w);color:var(--k);font:800 16px Manrope,sans-serif;cursor:pointer;box-shadow:4px 4px 0 var(--k)}
-.chips button[aria-pressed=true]{background:var(--y);transform:translate(2px,2px);box-shadow:2px 2px 0 var(--k)}
-.plan{background:var(--w);color:var(--k);border:3px solid var(--k);box-shadow:8px 8px 0 var(--k);padding:clamp(20px,3vw,34px)}
-.plan h3{margin-bottom:6px}
-.plan .why{margin:0 0 16px;font-weight:600}
-.plan ol{list-style:none;margin:0 0 18px;padding:0}
-.plan li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;padding:12px 0;border-top:2px dashed var(--k);font-weight:700}
-.plan li span:last-child{font-family:Unbounded,sans-serif;white-space:nowrap}
-.plan .tot{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;border-top:3px solid var(--k);padding-top:16px}
-.plan .tot b{font:800 clamp(22px,3vw,30px) Unbounded,sans-serif}
-@media(max-width:860px){.fit .in{grid-template-columns:minmax(0,1fr)}}
+.dir{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center;padding-block:clamp(40px,6vw,80px);border-bottom:1px solid var(--line)}
+.dir:nth-child(even) .mock{order:-1}
+.dir .lab{font-size:14px;color:var(--a2);font-weight:700;margin-bottom:14px}
+.dir>div>p{font-size:18px;color:var(--mute);max-width:44ch;margin:16px 0 26px}
+.svc{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 20px;padding:16px 0;border-top:1px solid var(--line)}
+.svc b{font-weight:600;font-size:17px}
+.svc .pr{font-weight:600;white-space:nowrap}
+.svc small{grid-column:1/-1;color:var(--mute);font-size:15px;line-height:1.5}
+.svc .meta{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px;color:var(--mute)}
+.pick{display:inline-flex;align-items:center;gap:8px;min-height:40px;cursor:pointer;font-weight:600;color:var(--ink)}
+.pick input{width:18px;height:18px;accent-color:var(--a2);margin:0}
+@media(max-width:900px){.dir{grid-template-columns:minmax(0,1fr)}.dir:nth-child(even) .mock{order:0}}
 
-.how{background:var(--m)}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;margin-top:34px}
-.step{background:var(--w);border:3px solid var(--k);padding:22px;box-shadow:6px 6px 0 var(--k)}
-.step:nth-child(2){transform:rotate(1.2deg)}.step:nth-child(3){transform:rotate(-1deg)}
-.step h3{font-size:20px;margin-bottom:10px}
-.step p{margin:0}
-.step svg{width:56px;height:56px;margin-bottom:12px}
+.mock{background:var(--g);border-radius:20px;padding:clamp(20px,4vw,44px);display:grid;place-items:center;min-height:380px}
+.phone{width:210px;aspect-ratio:9/18.5;border-radius:30px;background:#0c0e0d;padding:8px;box-shadow:0 30px 60px -25px rgba(0,0,0,.45)}
+.phone .scr{height:100%;border-radius:23px;position:relative;overflow:hidden;background:linear-gradient(160deg,#f6c7b4 0%,#c76d7e 55%,#3b2a4a 100%)}
+.phone .cap{position:absolute;left:12px;right:42px;top:44%;color:#fff;font-weight:800;font-size:19px;line-height:1.15;text-shadow:0 2px 10px rgba(0,0,0,.35)}
+.phone .side{position:absolute;right:10px;bottom:70px;display:grid;gap:14px;color:#fff;font-size:11px;text-align:center}
+.phone .side i{display:block;width:26px;height:26px;border-radius:50%;background:rgba(255,255,255,.85);margin:0 auto 3px}
+.phone .bar{position:absolute;left:12px;right:12px;bottom:18px;height:3px;background:rgba(255,255,255,.35);border-radius:2px}
+.phone .bar::after{content:"";display:block;width:38%;height:100%;background:#fff;border-radius:2px}
+.phone .nick{position:absolute;left:12px;bottom:30px;color:#fff;font-size:12px;font-weight:700}
+.browser{width:100%;max-width:440px;background:#fff;border-radius:12px;box-shadow:0 30px 60px -30px rgba(0,0,0,.3);overflow:hidden;border:1px solid var(--line)}
+.browser .top{display:flex;gap:6px;align-items:center;padding:10px 12px;border-bottom:1px solid var(--line)}
+.browser .top i{width:9px;height:9px;border-radius:50%;background:#d9dcda}
+.browser .top span{margin-left:10px;flex:1;background:var(--g);border-radius:6px;font-size:12px;color:var(--mute);padding:3px 10px}
+.browser .pg{padding:22px}
+.browser h4{margin:0 0 6px;font-size:22px;font-weight:600;letter-spacing:-.02em;line-height:1.15}
+.browser .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:16px 0}
+.browser .row div{background:var(--g);border-radius:8px;padding:10px;font-size:12px}
+.browser .row b{display:block;font-size:14px}
+.browser .cta{display:inline-block;background:var(--ink);color:#fff;border-radius:8px;padding:8px 14px;font-size:13px;font-weight:600}
+.tg{width:100%;max-width:400px;background:#fff;border-radius:16px;border:1px solid var(--line);box-shadow:0 30px 60px -30px rgba(0,0,0,.3);padding:16px;display:flex;flex-direction:column;gap:8px;font-size:14px}
+.tg .h{display:flex;gap:10px;align-items:center;padding-bottom:10px;border-bottom:1px solid var(--line);font-weight:700}
+.tg .h i{width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#3ddc97,#1b8f62)}
+.tg .h small{display:block;font-weight:500;color:var(--mute);font-size:12px}
+.tg p{margin:0;padding:9px 12px;border-radius:12px;max-width:85%}
+.tg .c{background:var(--g);align-self:flex-start}
+.tg .b{background:#dff7ea;align-self:flex-end}
+.chart{width:100%;max-width:440px;background:#fff;border-radius:14px;border:1px solid var(--line);box-shadow:0 30px 60px -30px rgba(0,0,0,.3);padding:20px}
+.chart .t{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:14px;color:var(--mute)}
+.chart .t b{color:var(--ink);font-size:24px;font-weight:600}
+.chart .bars{display:flex;align-items:flex-end;gap:6px;height:150px;margin:16px 0 8px}
+.chart .bars i{flex:1;background:#cfe9dc;border-radius:4px 4px 0 0}
+.chart .bars i:last-child{background:var(--a2)}
+.chart .m{display:flex;justify-content:space-between;font-size:11px;color:var(--mute)}
+.chart .up{color:var(--a2);font-weight:700}
+.ex{font-size:13px;color:var(--mute);margin-top:10px;text-align:center}
 
-.order{background:var(--k);color:var(--w)}
-.order .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:start}
-.order .lead{font-size:19px;margin:18px 0;max-width:38ch;opacity:.9}
-.order .tg{font:800 clamp(22px,3vw,32px) Unbounded,sans-serif;color:var(--y);text-decoration:none}
-form{background:var(--y);color:var(--k);border:3px solid var(--w);box-shadow:8px 8px 0 var(--r);padding:clamp(20px,3vw,32px);display:grid;gap:16px}
-form label{display:grid;gap:6px;font-weight:800}
-form input,form textarea{font:16px Manrope,sans-serif;padding:12px 14px;border:3px solid var(--k);background:var(--w);color:var(--k);min-height:50px}
-form textarea{min-height:110px;resize:vertical}
-.chosen{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
-.chosen span{background:var(--w);border:2px solid var(--k);padding:4px 10px;font-size:15px;font-weight:700}
-.chosen em{font-size:15px}
-#msg{margin:0;font-weight:700;min-height:24px}
-@media(max-width:860px){.order .in{grid-template-columns:minmax(0,1fr)}}
-footer{background:var(--k);color:var(--w);border-top:3px solid #333;font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:48px}
+.step{border-top:1px solid #3a423e;padding-top:22px}
+.step b{display:block;font-weight:600;font-size:19px;margin-bottom:8px;color:#fff}
+.step p{margin:0;color:#9aa39f;font-size:16px}
+.step span{display:inline-block;font-size:13px;color:var(--a);margin-bottom:14px}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
+
+.order .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px)}
+.order .lead{font-size:18px;margin:20px 0 26px;max-width:40ch}
+.order .tglink{font-size:22px;font-weight:600;color:var(--a2);text-decoration:none}
+form{display:grid;gap:18px}
+form label{display:grid;gap:8px;font-size:15px;font-weight:600}
+form input,form textarea{font:16px Manrope,sans-serif;padding:13px 14px;border-radius:10px;border:1px solid #cfd3d1;background:#fff;color:var(--ink);min-height:50px}
+form input:focus,form textarea:focus{border-color:var(--a2);outline:none;box-shadow:0 0 0 3px rgba(61,220,151,.25)}
+form textarea{min-height:120px;resize:vertical}
+.chosen{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.chosen span{background:var(--g);border-radius:8px;padding:6px 12px;font-size:14px;font-weight:600}
+.chosen em{font-size:14px;color:var(--mute);font-style:normal}
+#msg{margin:0;font-size:15px;color:var(--mute);min-height:22px}
+@media(max-width:900px){.order .in{grid-template-columns:minmax(0,1fr)}}
+footer{padding-block:28px;font-size:14px}
 footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.note{font-size:14px;margin-top:6px;opacity:.85}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+@media(prefers-reduced-motion:reduce){html,.log{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 
-<nav><div class="in"><b>Юля · ИИ</b><div class="links"><a href="#uslugi">Услуги</a><a href="#podbor">Подбор</a><a href="#kak">Как работаем</a></div><a class="btn y" href="#zayavka">Написать</a></div></nav>
+<nav><div class="in"><b>Юля<span>.</span>ИИ</b><div class="links"><a href="#uslugi">Услуги</a><a href="#kak">Как работаю</a><a href="#zayavka">Контакты</a></div><a class="btn" href="#zayavka">Обсудить задачу</a></div></nav>
 
-<header class="hero band"><div class="in">
+<header class="hero band dark"><div class="in">
   <div>
-    <h1>Ролики, сайты и боты для вашего бизнеса</h1>
-    <p>Делаю с помощью ИИ то, на что раньше нанимали студию. Быстро, под ключ и по понятной цене.</p>
-    <div class="row"><a class="btn" href="#podbor">Подобрать под мой бизнес</a><a class="btn wh" href="#uslugi">Все услуги</a></div>
+    <h1>Внедряю ИИ в малый бизнес</h1>
+    <p class="sub mute">Ролики и маскоты, сайты, Телеграм-боты и ИИ-помощники, которые отвечают клиентам. Делаю под ключ, чтобы вам не пришлось разбираться в нейросетях.</p>
+    <div class="row"><a class="btn" href="#zayavka">Обсудить задачу</a><a class="btn ghost" href="#uslugi">Услуги и цены</a></div>
+    <div class="tags"><span>Салоны и массаж</span><span>Кафе</span><span>Селлеры WB и Ozon</span><span>Автосервисы</span><span>Эксперты</span></div>
   </div>
-  <svg viewBox="0 0 520 480" role="img" aria-label="Гусыня-маскот в шарфе держит телефон с роликом, вокруг наклейки «Reels», «бот» и «сайт»">
-    <circle cx="270" cy="250" r="205" fill="var(--r)" stroke="var(--k)" stroke-width="4"/>
-    <circle cx="270" cy="250" r="160" fill="none" stroke="var(--k)" stroke-width="3" stroke-dasharray="4 14" opacity=".35"/>
-    <g stroke="var(--k)" stroke-width="4" stroke-linejoin="round">
-      <path d="M170 330 Q160 440 270 448 Q380 452 372 360 Q365 288 285 290 Q228 290 205 330Z" fill="#fff"/>
-      <path d="M320 330 Q352 362 340 405" fill="none" stroke="#cfd8d4" stroke-width="10" stroke-linecap="round"/>
-      <path d="M226 322 Q208 258 220 212 Q234 166 270 166" fill="none" stroke-width="54" stroke-linecap="round"/>
-      <path d="M226 322 Q208 258 220 212 Q234 166 270 166" fill="none" stroke="#fff" stroke-width="46" stroke-linecap="round"/>
-      <circle cx="276" cy="164" r="42" fill="#fff"/>
-      <path d="M312 166 q36 4 48 18 q-20 14 -50 6z" fill="#ff9f1c"/>
-      <circle cx="290" cy="152" r="7" fill="var(--k)" stroke="none"/><circle cx="292.5" cy="149.5" r="2.5" fill="#fff" stroke="none"/>
-      <path d="M280 136 q10 -6 20 0" fill="none" stroke-width="3" stroke-linecap="round"/>
-      <g transform="translate(262 124) rotate(-12)">
-        <ellipse cx="-15" cy="0" rx="17" ry="12" fill="var(--r)"/><ellipse cx="15" cy="0" rx="17" ry="12" fill="var(--r)"/>
-        <ellipse cx="0" cy="-10" rx="15" ry="13" fill="#ff7a6e"/><circle r="6" fill="var(--k)"/>
-      </g>
-      <path d="M200 258 Q238 278 268 252 L272 276 Q236 302 196 280Z" fill="var(--m)"/>
-      <path d="M216 282 l-10 54 l24 -2 l2 -48" fill="var(--m)"/>
-      <path d="M208 322 h24 M210 306 h22" stroke-width="3"/>
-      <g transform="rotate(-9 330 330)">
-        <rect x="288" y="250" width="96" height="166" rx="12" fill="var(--k)"/>
-        <rect x="296" y="262" width="80" height="142" rx="6" fill="var(--y)" stroke="none"/>
-        <circle cx="336" cy="322" r="24" fill="var(--r)"/>
-        <path d="M328 310 l20 12 l-20 12z" fill="#fff" stroke="none"/>
-        <rect x="306" y="380" width="44" height="7" fill="var(--k)" stroke="none"/>
-      </g>
-      <path d="M254 332 Q330 330 330 372 Q288 386 246 362Z" fill="#fff"/>
-      <path d="M228 446 l-12 18 h32z M300 448 l-8 18 h34z" fill="#ff9f1c"/>
-    </g>
-    <g font-family="Unbounded,sans-serif" font-weight="800" font-size="22" stroke="var(--k)" stroke-width="3">
-      <g transform="translate(18 70) rotate(-8)"><rect x="5" y="5" width="132" height="52" fill="var(--k)"/><rect width="132" height="52" fill="var(--m)"/><text x="66" y="35" text-anchor="middle" stroke="none" fill="var(--k)">Reels</text></g>
-      <g transform="translate(372 60) rotate(7)"><rect x="5" y="5" width="112" height="52" fill="var(--k)"/><rect width="112" height="52" fill="var(--w)"/><text x="56" y="35" text-anchor="middle" stroke="none" fill="var(--k)">бот</text></g>
-      <g transform="translate(400 380) rotate(-6)"><rect x="5" y="5" width="112" height="52" fill="var(--k)"/><rect width="112" height="52" fill="var(--l)"/><text x="56" y="35" text-anchor="middle" stroke="none" fill="var(--k)">сайт</text></g>
-      <g transform="translate(20 390) rotate(5)"><path d="M0 26 l12 -26 l12 26 l26 12 l-26 12 l-12 26 l-12 -26 l-26 -12z" fill="var(--w)" transform="translate(30 0)"/></g>
-    </g>
-  </svg>
+  <div class="chat" aria-label="Демо ИИ-помощника">
+    <header><div class="av">Ю</div><div><b>ИИ-помощник</b><small>онлайн</small></div></header>
+    <div class="log" id="log" aria-live="polite"></div>
+    <div class="quick" id="quick"></div>
+  </div>
 </div></header>
 
-<div class="ticker" aria-hidden="true"><div id="tick"></div></div>
-
-<section id="uslugi" class="band dirs"><div class="in">
-  <div class="head"><h2>Что я делаю</h2><p>Можно взять одну услугу или собрать набор. Отметьте нужное галочкой, оно само попадёт в заявку.</p></div>
-  <div id="dirs"></div>
-  <p class="note">Цены стартовые: точную назову, когда пойму задачу.</p>
+<section class="band pain"><div class="in">
+  <p>Конкуренты уже снимают ролики с ИИ и ставят ботов на запись. <span>Разбираться в десятке нейросетей самому долго и дорого.</span> Я беру это на себя и сдаю готовый результат.</p>
 </div></section>
 
-<section id="podbor" class="band fit"><div class="in">
-  <div>
-    <h2>Какой у вас бизнес?</h2>
-    <p class="sub">Нажмите, и я покажу набор, с которого стоит начать именно вам.</p>
-    <div class="chips" id="chips"></div>
-  </div>
-  <div class="plan" id="plan"></div>
-</div></section>
+<section id="uslugi" class="band" style="padding-top:0"><div class="in" id="dirs"></div>
+  <p class="in mute" style="font-size:14px;margin-top:20px">Цены стартовые: точную назову, когда пойму задачу.</p>
+</section>
 
-<section id="kak" class="band how"><div class="in">
-  <h2>Как работаем</h2>
+<section id="kak" class="band dark"><div class="in">
+  <h2>Как я работаю</h2>
   <div class="steps" id="steps"></div>
 </div></section>
 
 <section id="zayavka" class="band order"><div class="in">
   <div>
     <h2>Расскажите о задаче</h2>
-    <p class="lead">Заполните форму и нажмите кнопку: текст заявки скопируется и откроется мой Телеграм. Останется вставить и отправить. Отвечаю в течение дня.</p>
-    <a class="tg" id="tg" href="#">@juliyajuly</a>
+    <p class="lead mute">Заполните форму и нажмите кнопку: текст заявки скопируется и откроется мой Телеграм. Останется вставить и отправить. Отвечаю в течение дня.</p>
+    <a class="tglink" id="tg" href="#">@juliyajuly</a>
   </div>
   <form id="f">
     <label for="name">Как вас зовут<input id="name" autocomplete="name"></label>
     <label for="biz">Бизнес и город<input id="biz" placeholder="Например: салон маникюра, Уфа"></label>
-    <div><b>Что интересно</b><div class="chosen" id="chosen"></div></div>
+    <div><b style="font-size:15px;font-weight:600">Что интересно</b><div class="chosen" id="chosen"></div></div>
     <label for="task">Что хотите получить<textarea id="task" placeholder="Например: больше записей на массаж из Инстаграма"></textarea></label>
-    <button class="btn" type="submit">Скопировать и открыть Телеграм</button>
+    <button class="btn ink" type="submit">Скопировать и открыть Телеграм</button>
     <p id="msg" role="status"></p>
   </form>
 </div></section>
 
-<footer class="band"><div class="in"><span>Юля · ИИ для бизнеса</span><span>Ролики, сайты, боты, разведка ниши</span></div></footer>
+<footer class="dark band"><div class="in"><span>Юля · ИИ для бизнеса</span><span class="mute">Ролики, сайты, боты, ИИ-помощники</span></div></footer>
 
 <script>
 {
 const TG='juliyajuly';
 const S={
- reels:{t:'Ролики для рилс и Shorts',d:'Сценарий с крючком в первые 2 секунды, кадры, оживление, озвучка, субтитры и звук. Готовый вертикальный ролик до 30 секунд.',s:'2–3 дня',p:3000},
- mascot:{t:'Маскот бренда и мультсериал',d:'Придумаю героя, который станет лицом бизнеса: внешность, характер, имя. И первые 5 серий с ним.',s:'1–2 недели',p:25000},
- content:{t:'Сценарии и контент-план',d:'Разберу, что залетает у конкурентов, и напишу 10 сценариев под ваш бизнес, шапку профиля и закреп.',s:'2–4 дня',p:4000},
- site:{t:'Сайт или лендинг',d:'Одностраничник с услугами, ценами и записью или сайт посложнее, со входом и бронированием. Заявки сразу в Телеграм.',s:'3–7 дней',p:15000},
- magnet:{t:'Лид-магнит и гайд',d:'Гайд, чек-лист или мини-курс красивой страницей, который отдаёте за подписку или контакт.',s:'2–4 дня',p:5000},
- bot:{t:'Телеграм-бот',d:'Запись, каталог, приём заявок. Для селлеров: бот, который проверяет отзыв и выплачивает кэшбек.',s:'3–7 дней',p:10000},
- agent:{t:'ИИ-помощник для клиентов',d:'Отвечает клиентам в Телеграме вашими словами: цены, запись, адрес. Сложное передаёт вам, все переписки видны.',s:'1–2 недели',p:20000},
- niche:{t:'Разведка ниши и спроса',d:'Сколько людей ищет ваши услуги в Яндексе, растёт ли спрос, что продают конкуренты и где сидят клиенты.',s:'2–3 дня',p:5000},
+ reels:{t:'Ролики для рилс и Shorts',d:'Сценарий с крючком в первые 2 секунды, кадры, оживление, озвучка, субтитры и звук.',s:'2–3 дня',p:3000},
+ mascot:{t:'Маскот бренда и мультсериал',d:'Герой, который станет лицом бизнеса: внешность, характер, имя. И первые 5 серий с ним.',s:'1–2 недели',p:25000},
+ content:{t:'Сценарии и контент-план',d:'Разбор того, что залетает у конкурентов, 10 сценариев под ваш бизнес, шапка профиля и закреп.',s:'2–4 дня',p:4000},
+ site:{t:'Сайт или лендинг',d:'Одностраничник с услугами, ценами и записью или сайт со входом и бронированием. Заявки сразу в Телеграм.',s:'3–7 дней',p:15000},
+ magnet:{t:'Лид-магнит и гайд',d:'Гайд, чек-лист или мини-курс страницей, который отдаёте за подписку или контакт.',s:'2–4 дня',p:5000},
+ bot:{t:'Телеграм-бот',d:'Запись, каталог, приём заявок. Для селлеров: проверка отзыва и выплата кэшбека.',s:'3–7 дней',p:10000},
+ agent:{t:'ИИ-помощник для клиентов',d:'Отвечает в Телеграме вашими словами: цены, запись, адрес. Сложное передаёт вам.',s:'1–2 недели',p:20000},
+ niche:{t:'Разведка ниши и спроса',d:'Сколько людей ищет ваши услуги, растёт ли спрос, что продают конкуренты и где сидят клиенты.',s:'2–3 дня',p:5000},
  geo:{t:'Карты и ответы нейросетей',d:'Чтобы вас находили в Яндекс Картах, 2ГИС и в ответах Алисы и ChatGPT. С замером до и после.',s:'1 неделя',p:7000}
 };
-const pic={
- video:`<svg viewBox="0 0 420 300" aria-hidden="true" stroke="#111" stroke-width="4" stroke-linejoin="round"><rect x="40" y="110" width="230" height="150" fill="#ff4b3e"/><path d="M40 110 l20 -46 h230 l-20 46z" fill="#fff"/><path d="M82 64 l-16 46 M132 64 l-16 46 M182 64 l-16 46 M232 64 l-16 46" stroke-width="10"/><path d="M40 110 l-8 -50 l228 -40 l8 50z" fill="#111"/><path d="M70 50 l30 -6 M130 40 l30 -6 M190 30 l30 -6" stroke="#fff" stroke-width="10"/><g transform="rotate(8 330 170)"><rect x="285" y="70" width="96" height="176" rx="12" fill="#111"/><rect x="293" y="82" width="80" height="150" rx="6" fill="#ffd23f" stroke="none"/><path d="M322 140 l24 16 l-24 16z" fill="#111" stroke="none"/></g><text x="155" y="200" text-anchor="middle" font-family="Unbounded,sans-serif" font-weight="800" font-size="28" fill="#fff" stroke="none">Дубль 1</text></svg>`,
- web:`<svg viewBox="0 0 420 300" aria-hidden="true" stroke="#111" stroke-width="4" stroke-linejoin="round"><rect x="40" y="40" width="300" height="210" fill="#fff"/><rect x="40" y="40" width="300" height="34" fill="#111"/><circle cx="62" cy="57" r="7" fill="#ff4b3e"/><circle cx="84" cy="57" r="7" fill="#ffd23f"/><circle cx="106" cy="57" r="7" fill="#7fe0bf"/><rect x="62" y="96" width="150" height="22" fill="#111"/><rect x="62" y="130" width="200" height="10" fill="#ddd" stroke="none"/><rect x="62" y="148" width="170" height="10" fill="#ddd" stroke="none"/><rect x="62" y="178" width="100" height="40" fill="#ff4b3e"/><rect x="232" y="96" width="86" height="122" fill="#b9a8ff"/><path d="M300 210 l70 40 l-34 6 l20 34 l-14 8 l-20 -34 l-24 24z" fill="#ffd23f"/></svg>`,
- bot:`<svg viewBox="0 0 420 300" aria-hidden="true" stroke="#111" stroke-width="4" stroke-linejoin="round"><rect x="150" y="30" width="120" height="100" rx="18" fill="#7fe0bf"/><path d="M210 30 v-16" /><circle cx="210" cy="12" r="8" fill="#ff4b3e"/><circle cx="182" cy="76" r="12" fill="#111"/><circle cx="238" cy="76" r="12" fill="#111"/><path d="M190 106 q20 12 40 0" fill="none"/><rect x="30" y="150" width="230" height="52" fill="#fff"/><text x="48" y="183" font-family="Manrope,sans-serif" font-weight="800" font-size="19" fill="#111" stroke="none">Есть окно на 15:00?</text><rect x="150" y="220" width="240" height="52" fill="#111"/><text x="168" y="253" font-family="Manrope,sans-serif" font-weight="800" font-size="19" fill="#ffd23f" stroke="none">Да! Записала вас</text></svg>`,
- grow:`<svg viewBox="0 0 420 300" aria-hidden="true" stroke="#111" stroke-width="4" stroke-linejoin="round"><rect x="30" y="200" width="56" height="70" fill="#fff"/><rect x="104" y="160" width="56" height="110" fill="#ffd23f"/><rect x="178" y="110" width="56" height="160" fill="#7fe0bf"/><rect x="252" y="60" width="56" height="210" fill="#ff4b3e"/><path d="M20 270 h380"/><g transform="translate(350 40)"><path d="M0 70 C-30 30 -30 0 0 0 C30 0 30 30 0 70z" fill="#b9a8ff"/><circle cy="24" r="10" fill="#fff"/></g><path d="M40 170 L130 120 L200 80 L280 30" fill="none" stroke-dasharray="10 10"/></svg>`
+const M={
+ video:`<div class="phone"><div class="scr"><div class="cap">Маникюр за 2 500 ₽ или за 900? Смотрим разницу</div><div class="side"><span><i></i>12,4K</span><span><i></i>318</span><span><i></i>1,2K</span></div><div class="nick">@salon.example</div><div class="bar"></div></div></div><p class="ex">Пример кадра ролика</p>`,
+ web:`<div class="browser"><div class="top"><i></i><i></i><i></i><span>studio-example.ru</span></div><div class="pg"><h4>Детейлинг с гарантией на керамику</h4><p class="mute" style="font-size:13px;margin:0">Полировка, керамика, химчистка салона</p><div class="row"><div><b>от 8 000 ₽</b>Полировка</div><div><b>от 25 000 ₽</b>Керамика</div><div><b>от 6 000 ₽</b>Химчистка</div></div><span class="cta">Записаться</span></div></div><p class="ex">Пример страницы</p>`,
+ bot:`<div class="tg"><div class="h"><i></i><div>Салон «Пример»<small>бот, отвечает сразу</small></div></div><p class="c">Здравствуйте! Сколько стоит массаж спины?</p><p class="b">Здравствуйте! Массаж спины 40 минут стоит 2 000 ₽. Есть окно сегодня в 18:00 и завтра в 11:00. Записать?</p><p class="c">Завтра в 11</p><p class="b">Готово, записала вас на завтра, 11:00. Напомню за 2 часа.</p></div><p class="ex">Пример переписки</p>`,
+ grow:`<div class="chart"><div class="t"><span>Запросов в месяц<br><b>4 820</b></span><span class="up">+38% за год</span></div><div class="bars">${[40,44,38,47,52,50,55,58,61,57,66,72].map(h=>`<i style="height:${h}%"></i>`).join('')}</div><div class="m"><span>янв</span><span>апр</span><span>июл</span><span>окт</span><span>дек</span></div></div><p class="ex">Пример отчёта о спросе</p>`
 };
 const D=[
- {c:'var(--r)',h:'Видео и мультики',p:'Короткие ролики и персонаж-маскот, ради которого на вас подписываются. Это самый дешёвый способ получать охваты без рекламы.',pic:'video',ids:['reels','mascot','content']},
- {c:'var(--l)',h:'Сайты и гайды',p:'Страница, по которой клиент понимает, что вы делаете и сколько стоит, и сразу оставляет заявку.',pic:'web',ids:['site','magnet']},
- {c:'var(--m)',h:'Боты и ИИ-помощники',p:'Отвечают клиентам ночью и в выходные, записывают и собирают заявки, пока вы работаете.',pic:'bot',ids:['bot','agent']},
- {c:'var(--y)',h:'Спрос и продвижение',p:'Сначала цифры: есть ли спрос и где ваши клиенты. Потом делаем так, чтобы вас находили в картах и нейросетях.',pic:'grow',ids:['niche','geo']}
+ {l:'Видео и контент',h:'Ролики, которые смотрят до конца',p:'Короткие ролики и свой персонаж-маскот. Самый дешёвый способ получать охваты без рекламы.',m:'video',ids:['reels','mascot','content']},
+ {l:'Сайты',h:'Страница, которая приводит заявки',p:'Клиент сразу понимает, что вы делаете и сколько это стоит, и оставляет заявку.',m:'web',ids:['site','magnet']},
+ {l:'Боты и ИИ-помощники',h:'Отвечают клиентам, пока вы работаете',p:'Ночью, в выходные и во время записи: называют цены, записывают и собирают заявки.',m:'bot',ids:['bot','agent']},
+ {l:'Спрос и продвижение',h:'Сначала цифры, потом реклама',p:'Проверяю, есть ли спрос и где ваши клиенты, и делаю так, чтобы вас находили в картах и нейросетях.',m:'grow',ids:['niche','geo']}
 ];
 const B=[
- {k:'salon',t:'Салон красоты и массаж',why:'Клиентки выбирают глазами и записываются в переписке. Ролики дают охват, бот берёт запись на себя, карты приводят тех, кто ищет рядом.',ids:['reels','bot','geo']},
- {k:'cafe',t:'Кафе и рестораны',why:'Еду продают ролики, а маскот делает из заведения место, о котором говорят. Карты отвечают на «где поесть рядом».',ids:['mascot','geo','content']},
- {k:'wb',t:'Селлер WB и Ozon',why:'Сначала проверяем спрос, потом бот собирает отзывы за кэшбек и поднимает карточку.',ids:['niche','bot','reels']},
- {k:'auto',t:'Детейлинг и автосервис',why:'Дорогую услугу покупают после доверия: сайт с ценами, ролики «до и после», карты и ответы нейросетей.',ids:['site','reels','geo']},
- {k:'expert',t:'Эксперт и блогер',why:'Нужны охваты и способ превращать подписчиков в заявки: сценарии, лид-магнит и помощник, который отвечает за вас.',ids:['content','magnet','agent']}
+ {k:'salon',t:'Салон красоты',why:'Клиентки выбирают глазами и записываются в переписке. Я бы начала с этого:',ids:['reels','bot','geo']},
+ {k:'cafe',t:'Кафе',why:'Еду продают ролики, а маскот делает заведение местом, о котором говорят. Начать стоит так:',ids:['mascot','geo','content']},
+ {k:'wb',t:'Селлер WB',why:'Сначала проверим спрос, потом бот соберёт отзывы за кэшбек. Набор такой:',ids:['niche','bot','reels']},
+ {k:'auto',t:'Автосервис',why:'Дорогую услугу покупают после доверия: страница с ценами, ролики «до и после», карты.',ids:['site','reels','geo']},
+ {k:'expert',t:'Эксперт',why:'Нужны охваты и способ превращать подписчиков в заявки:',ids:['content','magnet','agent']}
 ];
-const steps=[
- ['Пишете в Телеграм','Коротко: что за бизнес и чего хотите.','<circle cx="28" cy="28" r="24" fill="#7fe0bf"/><path d="M14 28 l30 -12 l-8 26 l-8 -8z" fill="#fff"/>'],
- ['Обсуждаем','Уточняю задачу и называю цену и срок до начала работы.','<rect x="4" y="10" width="34" height="24" fill="#ffd23f"/><rect x="18" y="26" width="34" height="22" fill="#fff"/>'],
- ['Делаю и показываю','Первый вариант быстро, дальше правки по шагам.','<rect x="6" y="8" width="44" height="32" fill="#b9a8ff"/><path d="M22 16 l14 8 l-14 8z" fill="#111"/><path d="M18 48 h20"/>'],
- ['Сдаю под ключ','Файлы, доступы и инструкция. Подскажу, что делать дальше.','<path d="M8 22 h40 v28 h-40z" fill="#ff4b3e"/><path d="M4 14 h48 v8 h-48z M28 14 v36" fill="#fff"/>']
-];
+const steps=[['Пишете в Телеграм','Коротко: что за бизнес и чего хотите.','15 минут'],['Обсуждаем','Уточняю задачу, называю цену и срок до начала работы.','1 день'],['Делаю и показываю','Первый вариант быстро, дальше правки по шагам.','от 2 дней'],['Сдаю под ключ','Файлы, доступы и инструкция. Подскажу, что дальше.','в срок']];
 const $=i=>document.getElementById(i);
-const rub=n=>'от '+n.toLocaleString('ru-RU')+' ₽';
+const rub=n=>n.toLocaleString('ru-RU')+' ₽';
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const picked=new Set();
 try{(JSON.parse(localStorage.getItem('uslugi-picked'))||[]).forEach(x=>S[x]&&picked.add(x))}catch(e){}
+const slow=!matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-$('tick').innerHTML=[...Object.values(S),...Object.values(S)].map(s=>`<span>${s.t}</span>`).join('');
-$('dirs').innerHTML=D.map(d=>`<article class="dir" style="--c:${d.c}">
- <div class="txt"><h3 style="font-size:clamp(26px,3.4vw,40px)">${d.h}</h3><p>${d.p}</p>
- ${d.ids.map(id=>{const s=S[id];return `<div class="svc"><h3>${s.t}</h3><span class="pr">${rub(s.p)}</span><p class="d">${s.d}</p>
- <div class="meta"><i>${s.s}</i><label class="pick"><input type="checkbox" data-id="${id}"> В заявку</label></div></div>`}).join('')}
- </div><div class="pic">${pic[d.pic]}</div></article>`).join('');
+$('dirs').innerHTML=D.map(d=>`<article class="dir"><div><div class="lab">${d.l}</div><h2>${d.h}</h2><p>${d.p}</p>
+${d.ids.map(id=>{const s=S[id];return `<div class="svc"><b>${s.t}</b><span class="pr">от ${rub(s.p)}</span><small>${s.d}</small><div class="meta"><span>${s.s}</span><label class="pick"><input type="checkbox" data-id="${id}"> В заявку</label></div></div>`}).join('')}
+</div><div class="mock" style="flex-direction:column">${M[d.m]}</div></article>`).join('');
+$('steps').innerHTML=steps.map(([t,d,s])=>`<div class="step"><span>${s}</span><b>${t}</b><p>${d}</p></div>`).join('');
 
-let biz=B[0].k;
-function drawChips(){$('chips').innerHTML=B.map(b=>`<button type="button" data-k="${b.k}" aria-pressed="${b.k===biz}">${b.t}</button>`).join('')}
-function drawPlan(){const b=B.find(x=>x.k===biz);const sum=b.ids.reduce((a,id)=>a+S[id].p,0);
- $('plan').innerHTML=`<h3>${b.t}</h3><p class="why">${b.why}</p><ol>${b.ids.map(id=>`<li><span>${S[id].t}</span><span>${rub(S[id].p)}</span></li>`).join('')}</ol>
- <div class="tot"><b>${rub(sum)}</b><button type="button" class="btn" id="takeplan">Взять этот набор</button></div>`}
 function syncChecks(){document.querySelectorAll('#dirs input[data-id]').forEach(c=>c.checked=picked.has(c.dataset.id))}
-function drawChosen(){const l=[...picked];$('chosen').innerHTML=l.length?l.map(id=>`<span>${S[id].t}</span>`).join(''):'<em>Отметьте услуги галочкой «В заявку» выше</em>';try{localStorage.setItem('uslugi-picked',JSON.stringify(l))}catch(e){}}
-
-$('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;biz=b.dataset.k;drawChips();drawPlan()});
-$('plan').addEventListener('click',e=>{if(e.target.id!=='takeplan')return;const b=B.find(x=>x.k===biz);b.ids.forEach(id=>picked.add(id));if(!$('biz').value)$('biz').value=b.t;syncChecks();drawChosen();$('zayavka').scrollIntoView()});
+function drawChosen(){const l=[...picked];$('chosen').innerHTML=l.length?l.map(id=>`<span>${S[id].t}</span>`).join(''):'<em>Отметьте услуги «В заявку» выше или подберите набор в чате</em>';try{localStorage.setItem('uslugi-picked',JSON.stringify(l))}catch(e){}}
 $('dirs').addEventListener('change',e=>{const c=e.target;if(!c.dataset.id)return;c.checked?picked.add(c.dataset.id):picked.delete(c.dataset.id);drawChosen()});
-$('steps').innerHTML=steps.map(([t,d,i])=>`<div class="step"><svg viewBox="0 0 56 56" aria-hidden="true" stroke="#111" stroke-width="3" stroke-linejoin="round" fill="none">${i}</svg><h3>${t}</h3><p>${d}</p></div>`).join('');
+
+/* демо-чат */
+const log=$('log'),quick=$('quick');
+const wait=ms=>new Promise(r=>setTimeout(r,slow?ms:0));
+function add(html,who){const d=document.createElement('div');d.className='msg '+who;d.innerHTML=html;log.appendChild(d);log.scrollTop=log.scrollHeight;return d}
+async function bot(html){const t=document.createElement('div');t.className='msg bot typing';t.innerHTML='<i></i><i></i><i></i>';log.appendChild(t);log.scrollTop=log.scrollHeight;await wait(900);t.remove();return add(html,'bot')}
+function chips(){quick.innerHTML=B.map(b=>`<button type="button" data-k="${b.k}">${b.t}</button>`).join('')}
+quick.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const x=B.find(v=>v.k===b.dataset.k);
+ quick.querySelectorAll('button').forEach(q=>q.disabled=true);
+ add(esc(x.t),'me');await wait(300);
+ const sum=x.ids.reduce((a,id)=>a+S[id].p,0);
+ const m=await bot(`${x.why}<ul>${x.ids.map(id=>`<li><span>${S[id].t}</span><b>от ${rub(S[id].p)}</b></li>`).join('')}</ul><div class="sum"><span>Итого</span><span>от ${rub(sum)}</span></div><button type="button">Отправить заявку с этим набором</button>`);
+ m.querySelector('button').addEventListener('click',()=>{x.ids.forEach(id=>picked.add(id));if(!$('biz').value)$('biz').value=x.t;syncChecks();drawChosen();$('zayavka').scrollIntoView()});
+ await wait(500);await bot('Хотите посмотреть другой бизнес? Выберите ниже.');
+ quick.querySelectorAll('button').forEach(q=>q.disabled=false);
+});
+(async()=>{chips();quick.querySelectorAll('button').forEach(q=>q.disabled=true);await bot('Здравствуйте! Я ИИ-помощник Юли. Подберу, с чего начать внедрение ИИ в вашем бизнесе.');await wait(300);await bot('Какой у вас бизнес?');quick.querySelectorAll('button').forEach(q=>q.disabled=false)})();
 
 const url='https://t.me/'+TG;$('tg').href=url;$('tg').textContent='@'+TG;
 $('f').addEventListener('submit',async e=>{
@@ -278,7 +275,7 @@ $('f').addEventListener('submit',async e=>{
  $('msg').textContent=ok?'Текст скопирован. Вставьте его в сообщение в Телеграме.':'Не получилось скопировать. Напишите в Телеграм @'+TG+' своими словами.';
  const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener';a.click();
 });
-drawChips();drawPlan();syncChecks();drawChosen();
+syncChecks();drawChosen();
 }
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
