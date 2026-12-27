@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Юля · ИИ для бизнеса</title>
-<meta name="claude:search" content="Сайт ИИ-интегратора для малого бизнеса: ролики с ИИ, маскоты, сайты, Телеграм-боты, ИИ-помощники, разведка спроса и продвижение в картах. Тёмный первый экран с работающим демо-чатом, который подбирает набор услуг под бизнес, ниже светлые разделы с макетами телефона, сайта, переписки и графика спроса, цены и форма заявки в Телеграм.">
+<meta name="claude:search" content="Сайт ИИ-интегратора для малого бизнеса: бесплатный разбор, ролики и аватары с ИИ, визуал для маркетплейсов, ИИ-сотрудники, сайты, разведка спроса, база знаний, адаптация сотрудников, обучение и сопровождение, частые вопросы. Тёмный первый экран с работающим демо-чатом, который подбирает набор услуг под бизнес, ниже светлые разделы с макетами телефона, сайта, переписки и графика спроса, цены и форма заявки в Телеграм.">
 <link rel="preload" href="fonts/manrope-cyr.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:Manrope;font-weight:300 800;font-display:swap;src:url(fonts/manrope-cyr.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
@@ -146,6 +146,33 @@ form textarea{min-height:120px;resize:vertical}
 .chosen em{font-size:14px;color:var(--mute);font-style:normal}
 #msg{margin:0;font-size:15px;color:var(--mute);min-height:22px}
 @media(max-width:900px){.order .in{grid-template-columns:minmax(0,1fr)}}
+.start .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center;background:var(--g);border-radius:22px;padding:clamp(24px,4vw,56px)}
+.start .lab,.faq .lab{font-size:14px;color:var(--a2);font-weight:700;margin-bottom:14px}
+.start p{font-size:18px;margin:18px 0 28px;max-width:48ch}
+.ints b{display:block;font-weight:600;margin-bottom:16px}
+#ints{display:flex;flex-wrap:wrap;gap:8px}
+#ints span{background:#fff;border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:15px;font-weight:600}
+@media(max-width:900px){.start .in{grid-template-columns:minmax(0,1fr)}}
+.card{width:100%;max-width:300px;background:#fff;border-radius:14px;border:1px solid var(--line);box-shadow:0 30px 60px -30px rgba(0,0,0,.3);overflow:hidden}
+.card .ph{aspect-ratio:3/4;background:linear-gradient(170deg,#e9efe9,#c9d7cf);position:relative;display:grid;place-items:center}
+.card .ph svg{width:62%}
+.card .bad{position:absolute;left:12px;top:12px;background:var(--ink);color:#fff;font-size:12px;font-weight:700;border-radius:6px;padding:4px 8px}
+.card .pts{position:absolute;right:10px;bottom:12px;display:grid;gap:6px}
+.card .pts span{background:#fff;border-radius:6px;padding:4px 8px;font-size:11px;font-weight:700;box-shadow:0 4px 12px rgba(0,0,0,.1)}
+.card .inf{padding:12px 14px;font-size:13px}
+.card .inf b{display:block;font-size:17px}
+.rep{width:100%;max-width:400px;background:#fff;border-radius:14px;border:1px solid var(--line);box-shadow:0 30px 60px -30px rgba(0,0,0,.3);padding:20px;font-size:14px}
+.rep h4{margin:0 0 4px;font-size:17px;font-weight:600}
+.rep .r{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+.rep .r b{font-weight:600;white-space:nowrap}
+.faq{background:var(--g)}
+.faq details{border-top:1px solid #d6dad8;padding:18px 0}
+.faq details:last-child{border-bottom:1px solid #d6dad8}
+.faq summary{cursor:pointer;font-size:19px;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:16px;min-height:44px;align-items:center}
+.faq summary::after{content:"+";font-size:26px;font-weight:400;color:var(--a2)}
+.faq details[open] summary::after{content:"−"}
+.faq details p{margin:10px 0 0;color:var(--mute);max-width:70ch}
+#faqs{margin-top:32px}
 footer{padding-block:28px;font-size:14px}
 footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media(prefers-reduced-motion:reduce){html,.log{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
@@ -153,13 +180,13 @@ footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </head>
 <body>
 
-<nav><div class="in"><b>Юля<span>.</span>ИИ</b><div class="links"><a href="#uslugi">Услуги</a><a href="#kak">Как работаю</a><a href="#zayavka">Контакты</a></div><a class="btn" href="#zayavka">Обсудить задачу</a></div></nav>
+<nav><div class="in"><b>Юля<span>.</span>ИИ</b><div class="links"><a href="#razbor">Разбор</a><a href="#uslugi">Услуги</a><a href="#kak">Как работаю</a><a href="#faq">Вопросы</a></div><a class="btn" href="#zayavka">Обсудить задачу</a></div></nav>
 
 <header class="hero band dark"><div class="in">
   <div>
     <h1>Внедряю ИИ в малый бизнес</h1>
-    <p class="sub mute">Ролики и маскоты, сайты, Телеграм-боты и ИИ-помощники, которые отвечают клиентам. Делаю под ключ, чтобы вам не пришлось разбираться в нейросетях.</p>
-    <div class="row"><a class="btn" href="#zayavka">Обсудить задачу</a><a class="btn ghost" href="#uslugi">Услуги и цены</a></div>
+    <p class="sub mute">Ролики и маскоты, визуал для маркетплейсов, сайты и ИИ-сотрудники, которые отвечают клиентам. Делаю под ключ, чтобы вам не пришлось разбираться в нейросетях.</p>
+    <div class="row"><a class="btn" href="#razbor">Бесплатный разбор</a><a class="btn ghost" href="#uslugi">Услуги и цены</a></div>
     <div class="tags"><span>Салоны и массаж</span><span>Кафе</span><span>Селлеры WB и Ozon</span><span>Автосервисы</span><span>Эксперты</span></div>
   </div>
   <div class="chat" aria-label="Демо ИИ-помощника">
@@ -173,6 +200,19 @@ footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <p>Конкуренты уже снимают ролики с ИИ и ставят ботов на запись. <span>Разбираться в десятке нейросетей самому долго и дорого.</span> Я беру это на себя и сдаю готовый результат.</p>
 </div></section>
 
+<section id="razbor" class="band start"><div class="in">
+  <div>
+    <div class="lab">С чего начать</div>
+    <h2>Бесплатный разбор: где ИИ окупится у вас</h2>
+    <p class="mute">30 минут в Телеграме или созвоне. Смотрю, как устроены заявки, запись, контент и общение с клиентами, и показываю 2–3 места, где ИИ сэкономит время или принесёт клиентов. Решаете сами, делать ли дальше.</p>
+    <a class="btn ink" href="#zayavka">Записаться на разбор</a>
+  </div>
+  <div class="ints">
+    <b>Подключаю ИИ к тому, чем вы уже пользуетесь</b>
+    <div id="ints"></div>
+  </div>
+</div></section>
+
 <section id="uslugi" class="band" style="padding-top:0"><div class="in" id="dirs"></div>
   <p class="in mute" style="font-size:14px;margin-top:20px">Цены стартовые: точную назову, когда пойму задачу.</p>
 </section>
@@ -180,6 +220,11 @@ footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <section id="kak" class="band dark"><div class="in">
   <h2>Как я работаю</h2>
   <div class="steps" id="steps"></div>
+</div></section>
+
+<section id="faq" class="band faq"><div class="in">
+  <h2>Частые вопросы</h2>
+  <div id="faqs"></div>
 </div></section>
 
 <section id="zayavka" class="band order"><div class="in">
@@ -206,32 +251,56 @@ const TG='juliyajuly';
 const S={
  reels:{t:'Ролики для рилс и Shorts',d:'Сценарий с крючком в первые 2 секунды, кадры, оживление, озвучка, субтитры и звук.',s:'2–3 дня',p:3000},
  mascot:{t:'Маскот бренда и мультсериал',d:'Герой, который станет лицом бизнеса: внешность, характер, имя. И первые 5 серий с ним.',s:'1–2 недели',p:25000},
- content:{t:'Сценарии и контент-план',d:'Разбор того, что залетает у конкурентов, 10 сценариев под ваш бизнес, шапка профиля и закреп.',s:'2–4 дня',p:4000},
+ avatar:{t:'Говорящий ИИ-аватар',d:'Ваше фото или персонаж говорит вашим текстом: приветствие, ответ на частый вопрос, поздравление клиентам.',s:'1–2 дня',p:1500},
+ content:{t:'Сценарии, карусели и контент-план',d:'Разбор того, что залетает у конкурентов, 10 сценариев или каруселей под ваш бизнес, шапка профиля и закреп.',s:'2–4 дня',p:4000},
+ mpphoto:{t:'Фото товара в нейросети',d:'Товар в красивых сценах и на моделях без фотографа и студии. 5 кадров для карточки и соцсетей.',s:'1–2 дня',p:2500},
+ mpinfo:{t:'Инфографика для карточки',d:'Слайды с преимуществами, размерами и составом по требованиям WB и Ozon.',s:'2–3 дня',p:3000},
+ mpvideo:{t:'Видеообложка карточки',d:'Короткое видео товара для WB, Ozon и Яндекс Маркета: оживление фото, движение камеры, текст.',s:'1–2 дня',p:2000},
+ admin:{t:'ИИ-администратор',d:'Отвечает клиентам в Телеграме вашими словами, называет цены, записывает и напоминает о визите. Сложное передаёт вам.',s:'1–2 недели',p:15000},
+ seller:{t:'ИИ-менеджер Авито и маркетплейсов',d:'Отвечает покупателям и на отзывы, пока вы заняты. Тон и правила задаёте вы.',s:'1–2 недели',p:15000},
+ dogrev:{t:'Догрев базы',d:'Находит клиентов, которые давно не приходили, и пишет им личное предложение. Возвращает тех, кто уже платил.',s:'1 неделя',p:10000},
+ bot:{t:'Телеграм-бот',d:'Запись, каталог, приём заявок, оплата. Для селлеров: проверка отзыва и выплата кэшбека.',s:'3–7 дней',p:10000},
+ spy:{t:'Разведчик конкурентов',d:'Раз в неделю присылает в Телеграм сводку: что конкуренты выложили, что у них залетело, какие цены и акции.',s:'3–5 дней',p:6000},
  site:{t:'Сайт или лендинг',d:'Одностраничник с услугами, ценами и записью или сайт со входом и бронированием. Заявки сразу в Телеграм.',s:'3–7 дней',p:15000},
- magnet:{t:'Лид-магнит и гайд',d:'Гайд, чек-лист или мини-курс страницей, который отдаёте за подписку или контакт.',s:'2–4 дня',p:5000},
- bot:{t:'Телеграм-бот',d:'Запись, каталог, приём заявок. Для селлеров: проверка отзыва и выплата кэшбека.',s:'3–7 дней',p:10000},
- agent:{t:'ИИ-помощник для клиентов',d:'Отвечает в Телеграме вашими словами: цены, запись, адрес. Сложное передаёт вам.',s:'1–2 недели',p:20000},
+ magnet:{t:'Лид-магнит, квиз или калькулятор',d:'Гайд, чек-лист, квиз или калькулятор цены на сайт. Человек получает пользу и оставляет контакт.',s:'2–4 дня',p:5000},
  niche:{t:'Разведка ниши и спроса',d:'Сколько людей ищет ваши услуги, растёт ли спрос, что продают конкуренты и где сидят клиенты.',s:'2–3 дня',p:5000},
- geo:{t:'Карты и ответы нейросетей',d:'Чтобы вас находили в Яндекс Картах, 2ГИС и в ответах Алисы и ChatGPT. С замером до и после.',s:'1 неделя',p:7000}
+ offer:{t:'Упаковка и оффер',d:'Разбор вашей аудитории и её слов, сильный оффер, линейка продуктов от бесплатного до основного.',s:'3–5 дней',p:7000},
+ geo:{t:'Карты и ответы нейросетей',d:'Чтобы вас находили в Яндекс Картах, 2ГИС и в ответах Алисы и ChatGPT. С замером до и после.',s:'1 неделя',p:7000},
+ kb:{t:'База знаний компании',d:'Собираю в одно место регламенты, прайсы, скрипты и ответы на частые вопросы. ИИ-помощник отвечает сотрудникам по этой базе, а не по памяти.',s:'1–2 недели',p:15000},
+ onboard:{t:'Адаптация нового сотрудника',d:'Система обучения: план первых дней, короткие уроки, проверочные вопросы и ИИ-наставник в Телеграме, который отвечает новичку и показывает вам, как он учится.',s:'1–2 недели',p:20000},
+ teach:{t:'Обучение команды',d:'Научу вас и сотрудников пользоваться ChatGPT и другими нейросетями под ваши задачи: тексты, картинки, ответы клиентам.',s:'занятие 1,5 часа',p:3000},
+ care:{t:'Сопровождение',d:'Слежу, чтобы всё работало, дорабатываю под новые задачи и каждый месяц присылаю отчёт, что сделали ИИ-сотрудники.',s:'в месяц',p:5000}
 };
 const M={
+ market:`<div class="card"><div class="ph"><span class="bad">Хит</span><svg viewBox="0 0 120 140" aria-hidden="true"><ellipse cx="60" cy="128" rx="40" ry="7" fill="#000" opacity=".12"/><rect x="30" y="30" width="60" height="96" rx="10" fill="#fff" stroke="#101211" stroke-width="2"/><rect x="40" y="14" width="40" height="20" rx="4" fill="#0a7d55"/><rect x="40" y="58" width="40" height="30" rx="4" fill="#dff7ea"/><path d="M48 73h24" stroke="#0a7d55" stroke-width="3"/></svg><div class="pts"><span>Без парабенов</span><span>500 мл</span><span>Хватит на 3 месяца</span></div></div><div class="inf"><b>1 290 ₽</b>Шампунь для окрашенных волос</div></div><p class="ex">Пример карточки товара</p>`,
+ care:`<div class="rep"><h4>Отчёт за месяц</h4><p class="mute" style="margin:0 0 10px">Что сделали ИИ-сотрудники</p><div class="r"><span>Ответов клиентам</span><b>1 240</b></div><div class="r"><span>Записей через бота</span><b>86</b></div><div class="r"><span>Вернулись после догрева</span><b>14</b></div><div class="r"><span>Ответов на отзывы</span><b>57</b></div><div class="r"><span>Вопросов новичков к базе знаний</span><b>132</b></div></div><p class="ex">Пример отчёта</p>`,
  video:`<div class="phone"><div class="scr"><div class="cap">Маникюр за 2 500 ₽ или за 900? Смотрим разницу</div><div class="side"><span><i></i>12,4K</span><span><i></i>318</span><span><i></i>1,2K</span></div><div class="nick">@salon.example</div><div class="bar"></div></div></div><p class="ex">Пример кадра ролика</p>`,
  web:`<div class="browser"><div class="top"><i></i><i></i><i></i><span>studio-example.ru</span></div><div class="pg"><h4>Детейлинг с гарантией на керамику</h4><p class="mute" style="font-size:13px;margin:0">Полировка, керамика, химчистка салона</p><div class="row"><div><b>от 8 000 ₽</b>Полировка</div><div><b>от 25 000 ₽</b>Керамика</div><div><b>от 6 000 ₽</b>Химчистка</div></div><span class="cta">Записаться</span></div></div><p class="ex">Пример страницы</p>`,
  bot:`<div class="tg"><div class="h"><i></i><div>Салон «Пример»<small>бот, отвечает сразу</small></div></div><p class="c">Здравствуйте! Сколько стоит массаж спины?</p><p class="b">Здравствуйте! Массаж спины 40 минут стоит 2 000 ₽. Есть окно сегодня в 18:00 и завтра в 11:00. Записать?</p><p class="c">Завтра в 11</p><p class="b">Готово, записала вас на завтра, 11:00. Напомню за 2 часа.</p></div><p class="ex">Пример переписки</p>`,
  grow:`<div class="chart"><div class="t"><span>Запросов в месяц<br><b>4 820</b></span><span class="up">+38% за год</span></div><div class="bars">${[40,44,38,47,52,50,55,58,61,57,66,72].map(h=>`<i style="height:${h}%"></i>`).join('')}</div><div class="m"><span>янв</span><span>апр</span><span>июл</span><span>окт</span><span>дек</span></div></div><p class="ex">Пример отчёта о спросе</p>`
 };
 const D=[
- {l:'Видео и контент',h:'Ролики, которые смотрят до конца',p:'Короткие ролики и свой персонаж-маскот. Самый дешёвый способ получать охваты без рекламы.',m:'video',ids:['reels','mascot','content']},
+ {l:'Видео и контент',h:'Ролики, которые смотрят до конца',p:'Короткие ролики, свой персонаж-маскот и говорящий аватар. Самый дешёвый способ получать охваты без рекламы.',m:'video',ids:['reels','mascot','avatar','content']},
+ {l:'Для маркетплейсов',h:'Карточка, на которую нажимают',p:'Фото, инфографика и видео товара без фотографа и студии. Для WB, Ozon, Яндекс Маркета и Авито.',m:'market',ids:['mpphoto','mpinfo','mpvideo']},
+ {l:'ИИ-сотрудники',h:'Работают, пока вы заняты клиентами',p:'Отвечают ночью и в выходные, записывают, возвращают старых клиентов и следят за конкурентами. Сложное передают вам.',m:'bot',ids:['admin','seller','dogrev','bot','spy']},
  {l:'Сайты',h:'Страница, которая приводит заявки',p:'Клиент сразу понимает, что вы делаете и сколько это стоит, и оставляет заявку.',m:'web',ids:['site','magnet']},
- {l:'Боты и ИИ-помощники',h:'Отвечают клиентам, пока вы работаете',p:'Ночью, в выходные и во время записи: называют цены, записывают и собирают заявки.',m:'bot',ids:['bot','agent']},
- {l:'Спрос и продвижение',h:'Сначала цифры, потом реклама',p:'Проверяю, есть ли спрос и где ваши клиенты, и делаю так, чтобы вас находили в картах и нейросетях.',m:'grow',ids:['niche','geo']}
+ {l:'Спрос и продвижение',h:'Сначала цифры, потом реклама',p:'Проверяю, есть ли спрос и где ваши клиенты, упаковываю предложение и делаю так, чтобы вас находили в картах и нейросетях.',m:'grow',ids:['niche','offer','geo']},
+ {l:'Команда и знания',h:'Новый сотрудник выходит на работу за дни, а не за месяцы',p:'Собираю знания компании в одну базу, выстраиваю обучение новичков и учу команду пользоваться ИИ. После сдачи остаюсь на связи.',m:'care',ids:['kb','onboard','teach','care']}
 ];
 const B=[
- {k:'salon',t:'Салон красоты',why:'Клиентки выбирают глазами и записываются в переписке. Я бы начала с этого:',ids:['reels','bot','geo']},
+ {k:'salon',t:'Салон красоты',why:'Клиентки выбирают глазами и записываются в переписке. Я бы начала с этого:',ids:['reels','admin','dogrev']},
  {k:'cafe',t:'Кафе',why:'Еду продают ролики, а маскот делает заведение местом, о котором говорят. Начать стоит так:',ids:['mascot','geo','content']},
- {k:'wb',t:'Селлер WB',why:'Сначала проверим спрос, потом бот соберёт отзывы за кэшбек. Набор такой:',ids:['niche','bot','reels']},
+ {k:'wb',t:'Селлер WB',why:'Карточка продаёт глазами, а отзывы решают остальное. Набор такой:',ids:['mpphoto','mpvideo','seller']},
  {k:'auto',t:'Автосервис',why:'Дорогую услугу покупают после доверия: страница с ценами, ролики «до и после», карты.',ids:['site','reels','geo']},
- {k:'expert',t:'Эксперт',why:'Нужны охваты и способ превращать подписчиков в заявки:',ids:['content','magnet','agent']}
+ {k:'expert',t:'Эксперт',why:'Нужны охваты и способ превращать подписчиков в заявки:',ids:['content','magnet','offer']}
+];
+const INT=['Telegram','MAX','Авито','Wildberries','Ozon','Яндекс Маркет','YCLIENTS','amoCRM','Google Таблицы','Яндекс Карты','2ГИС','Instagram','ВКонтакте'];
+const FAQ=[
+ ['У меня маленький бизнес. Мне это вообще нужно?','Как раз малому бизнесу ИИ окупается быстрее всего: один ИИ-администратор или пакет роликов заменяет часы работы владельца. На бесплатном разборе честно скажу, есть ли смысл.'],
+ ['Сколько моего времени это займёт?','Час на старте, чтобы рассказать о бизнесе и ответить на вопросы, и по 10–15 минут на проверку вариантов. Остальное делаю я.'],
+ ['У меня нет сайта и CRM. Можно начать?','Да. Начать можно с Телеграма и таблицы, а сайт или бот добавим, когда понадобятся.'],
+ ['Что если результат не понравится?','Показываю работу по шагам и правлю до согласования. Цену и объём фиксируем до начала, без доплат по ходу.'],
+ ['ИИ не наговорит клиентам лишнего?','ИИ-сотрудник отвечает только по вашим ценам и правилам. Вопросы, на которые нет ответа, он передаёт вам. Все переписки вы видите.']
 ];
 const steps=[['Пишете в Телеграм','Коротко: что за бизнес и чего хотите.','15 минут'],['Обсуждаем','Уточняю задачу, называю цену и срок до начала работы.','1 день'],['Делаю и показываю','Первый вариант быстро, дальше правки по шагам.','от 2 дней'],['Сдаю под ключ','Файлы, доступы и инструкция. Подскажу, что дальше.','в срок']];
 const $=i=>document.getElementById(i);
@@ -244,6 +313,8 @@ const slow=!matchMedia('(prefers-reduced-motion: reduce)').matches;
 $('dirs').innerHTML=D.map(d=>`<article class="dir"><div><div class="lab">${d.l}</div><h2>${d.h}</h2><p>${d.p}</p>
 ${d.ids.map(id=>{const s=S[id];return `<div class="svc"><b>${s.t}</b><span class="pr">от ${rub(s.p)}</span><small>${s.d}</small><div class="meta"><span>${s.s}</span><label class="pick"><input type="checkbox" data-id="${id}"> В заявку</label></div></div>`}).join('')}
 </div><div class="mock" style="flex-direction:column">${M[d.m]}</div></article>`).join('');
+$('ints').innerHTML=INT.map(x=>`<span>${x}</span>`).join('');
+$('faqs').innerHTML=FAQ.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
 $('steps').innerHTML=steps.map(([t,d,s])=>`<div class="step"><span>${s}</span><b>${t}</b><p>${d}</p></div>`).join('');
 
 function syncChecks(){document.querySelectorAll('#dirs input[data-id]').forEach(c=>c.checked=picked.has(c.dataset.id))}
